@@ -1,5 +1,7 @@
 import { BarChart2, Users, UploadCloud, FileText } from "lucide-react";
 
+import logo from "../../assets/logo.jpg";
+
 const Sidebar = ({ activePage, setPage }) => {
   const navItems = [
     { id: "dashboard", name_ar: "لوحة القيادة", icon: BarChart2 },
@@ -16,8 +18,14 @@ const Sidebar = ({ activePage, setPage }) => {
 
   return (
     <div className="h-full w-64 bg-indigo-800! text-white p-6 shadow-2xl flex flex-col fixed right-0 top-0 bottom-0 z-50">
-      <div className="text-2xl font-extrabold mb-8 border-b border-indigo-600! pb-4 text-center">
-        مؤشر (جامعة بيشة)
+      <div className="flex flex-row gap-2 items-center mb-8">
+        <div>
+          <img src={logo} alt="logo" className="w-12 h-12 rounded-full object-cover" />
+        </div>
+        <div className="text-1xl font-bold">
+          مؤشر (جامعة بيشة)
+        </div>
+        
       </div>
       <nav className="grow">
         {navItems.map((item) => (
